@@ -9,6 +9,8 @@ It creates:
 - A WebP image
 - Square JPEG, AVIF, and WebP thumbnails at 150 px, 300 px, and 600 px
 
+![Image Processing Result](public/image-processing-result.png)
+
 ## Build the Lambda layer:
 
 The build script creates dist/pillow-layer.zip:
